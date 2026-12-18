@@ -1,0 +1,32 @@
+{
+  "dataset": "synthetic test split (25%)",
+  "accuracy": 0.98,
+  "precision": 0.944,
+  "recall": 0.931,
+  "f1": 0.937,
+  "confusion_matrix": [
+    [
+      374,
+      4
+    ],
+    [
+      5,
+      67
+    ]
+  ],
+  "test_records": 450,
+  "isolation_anomaly_rate": 0.238,
+  "feature_importance": {
+    "amount_log": 0.37223771631131725,
+    "amount_vs_sender_mean": 0.2500681554084149,
+    "is_night": 0.1792309046232003,
+    "hour": 0.08697512494926475,
+    "sender_mean_amount": 0.058912171391473235,
+    "receiver_tx_count": 0.019619135272104116,
+    "sender_tx_count": 0.01744227974755548,
+    "is_foreign": 0.006957237523497186,
+    "is_online": 0.004062048959606125,
+    "is_wire": 0.0025408147697889563,
+    "is_cash": 0.0019544110437776695
+  }
+}

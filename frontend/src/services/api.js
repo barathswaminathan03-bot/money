@@ -1,0 +1,3 @@
+const BASE=import.meta.env.VITE_API_URL||'http://localhost:5000/api';
+async function request(path, options={}) { const r=await fetch(BASE+path,{headers:{'Content-Type':'application/json',...(options.headers||{})},...options}); const d=await (r.headers.get('content-type')?.includes('json')?r.json():r.blob()); if(!r.ok) throw new Error(d.error||'Request failed'); return d; }
+export const api={get:p=>request(p),post:(p,b)=>request(p,{method:'POST',body:JSON.stringify(b)}),patch:(p,b)=>request(p,{method:'PATCH',body:JSON.stringify(b)}),upload:async f=>{let d=new FormData();d.append('file',f);return request('/upload',{method:'POST',body:d,headers:{}})}};
